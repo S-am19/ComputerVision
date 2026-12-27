@@ -1,0 +1,8 @@
+opencv-python
+numpy
+matplotlib
+pytesseract
+streamlit
+pandas
+mrzscanner-docsaid
+onnxruntime

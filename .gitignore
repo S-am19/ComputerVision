@@ -1,0 +1,12 @@
+.venv/
+.runtime-deps/
+outputs/
+data/samples/*.jpg
+data/samples/*.jpeg
+data/samples/*.png
+data/samples/*.webp
+__pycache__/
+*.pyc
+.pytest_cache/
+.DS_Store
+
